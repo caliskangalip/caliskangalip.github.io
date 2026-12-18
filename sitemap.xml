@@ -1,32 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://caliskangalip.github.io/</loc>
-  <lastmod>2026-06-10T12:47:47+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://caliskangalip.github.io/store.html</loc>
-  <lastmod>2026-06-10T12:47:47+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://caliskangalip.github.io/privacy.html</loc>
-  <lastmod>2026-06-10T12:47:47+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://caliskangalip.github.io/index.html</loc>
-  <lastmod>2026-06-10T12:47:47+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://caliskangalip.github.io/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/math-number-puzzles/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/geometry-visual-puzzles/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/multiplication-games/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/logic-strategy/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/pattern-recognition/</loc></url>
+  <url><loc>https://caliskangalip.github.io/games/spatial-reasoning/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/complete-the-picture/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/find-the-missing-digits/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/four-consecutive-operations/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/geometry-games/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/hidden-symbols/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/liquid-levels-puzzle/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/match-equations-with-results/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/math-matrix/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/math-puzzles/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/missing-operator/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/moving-number-puzzle/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/multiplication-table-games/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/number-maze/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/number-wheels-puzzle/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/pattern-games/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/top-view-pyramid/</loc></url>
+  <url><loc>https://caliskangalip.github.io/game/top-view-ring/</loc></url>
+  <url><loc>https://caliskangalip.github.io/articles/</loc></url>
+  <url><loc>https://caliskangalip.github.io/articles/science-behind-brain-games/</loc></url>
+  <url><loc>https://caliskangalip.github.io/privacy.html</loc></url>
 </urlset>
