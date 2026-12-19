@@ -14,26 +14,15 @@
   <meta property="og:image:alt" content="Store Logo" />
   <style>
     :root{
-      --bg1:#0b1020;
-      --bg2:#111a33;
-      --card: rgba(255,255,255,.08);
-      --border: rgba(255,255,255,.14);
-      --text: rgba(255,255,255,.92);
-      --muted: rgba(255,255,255,.66);
+      --bg1:#0f172a;
+      --bg2:#0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #cbd5e1;
       --shadow: 0 20px 60px rgba(0,0,0,.35);
       --radius: 18px;
     }
-    @media (prefers-color-scheme: light){
-      :root{
-        --bg1:#f6f8ff; --bg2:#eef2ff;
-        --card: rgba(0,0,0,.04);
-        --border: rgba(0,0,0,.08);
-        --text: rgba(0,0,0,.88);
-        --muted: rgba(0,0,0,.55);
-        --shadow: 0 16px 50px rgba(0,0,0,.12);
-      }
-    }
-
     *{ box-sizing:border-box; }
     body{
       margin:0;
@@ -41,8 +30,8 @@
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
       color:var(--text);
       background:
-        radial-gradient(1100px 600px at 15% 20%, rgba(99,102,241,.35), transparent 60%),
-        radial-gradient(900px 500px at 85% 10%, rgba(16,185,129,.25), transparent 55%),
+        radial-gradient(1100px 600px at 15% 20%, rgba(124,58,237,.18), transparent 60%),
+        radial-gradient(900px 500px at 85% 10%, rgba(30,41,59,.65), transparent 55%),
         linear-gradient(180deg, var(--bg1), var(--bg2));
       display:flex;
       align-items:center;
@@ -82,7 +71,7 @@
       width: 64px;
       height: 64px;
       border-radius: 18px;
-      background: linear-gradient(135deg, rgba(255,255,255,.22), rgba(255,255,255,.06));
+      background: linear-gradient(135deg, rgba(196,181,253,.2), rgba(196,181,253,.05));
       display:grid;
       place-items:center;
       overflow:hidden;
@@ -119,8 +108,8 @@
     }
     .dot{
       width:8px; height:8px; border-radius:99px;
-      background: rgba(16,185,129,.9);
-      box-shadow: 0 0 0 3px rgba(16,185,129,.18);
+      background: rgba(124,58,237,.9);
+      box-shadow: 0 0 0 3px rgba(124,58,237,.2);
     }
 
     .content{ padding:18px 22px 22px; }
@@ -144,19 +133,19 @@
       padding:14px 14px;
       border-radius: 14px;
       border:1px solid var(--border);
-      background: rgba(255,255,255,.06);
+      background: rgba(15,23,42,.35);
       text-decoration:none;
       color: var(--text);
       transition: transform .08s ease, background .2s ease, border-color .2s ease;
     }
-    .btn:hover{ transform: translateY(-1px); background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.18); }
+    .btn:hover{ transform: translateY(-1px); background: rgba(124,58,237,.14); border-color: #a78bfa; }
     .btn:active{ transform: translateY(0px) scale(.99); }
 
     .icon{
       width:44px; height:44px;
       border-radius: 12px;
       display:grid; place-items:center;
-      background: rgba(0,0,0,.12);
+      background: rgba(15,23,42,.65);
       border:1px solid var(--border);
       flex: 0 0 auto;
       overflow:hidden;
@@ -193,10 +182,7 @@
       color: var(--muted);
       font-size: 12px;
       text-decoration: none;
-      border-bottom: 1px dashed rgba(255,255,255,.25);
-    }
-    @media (prefers-color-scheme: light){
-      .smalllink{ border-bottom-color: rgba(0,0,0,.18); }
+      border-bottom: 1px dashed rgba(196,181,253,.5);
     }
     .smalllink:hover{ color: var(--text); }
 
@@ -204,13 +190,10 @@
 
     .spinner{
       width:16px; height:16px;
-      border:2px solid rgba(255,255,255,.25);
-      border-top-color: rgba(255,255,255,.85);
+      border:2px solid rgba(203,213,225,.25);
+      border-top-color: #c4b5fd;
       border-radius:99px;
       animation: spin 1s linear infinite;
-    }
-    @media (prefers-color-scheme: light){
-      .spinner{ border-color: rgba(0,0,0,.18); border-top-color: rgba(0,0,0,.65); }
     }
     @keyframes spin{ to{ transform: rotate(360deg); } }
   </style>
